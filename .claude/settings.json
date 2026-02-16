@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv sync --all-extras 2>&1 | tail -5"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [],
+    "PostToolUse": []
+  },
+  "permissions": {
+    "allow": [
+      "Bash(uv run pytest*)",
+      "Bash(uv run ruff*)",
+      "Bash(uv sync*)",
+      "Bash(uv run embed*)",
+      "Bash(git *)"
+    ]
+  }
+}
